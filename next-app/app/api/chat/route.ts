@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { isValidMessages } from "@/lib/validation";
+import { isValidMessages } from "../../../lib/validation.mjs";
 export const runtime="nodejs"; export const maxDuration=60;
 export async function POST(request:NextRequest){
  if(process.env.NODE_ENV==="production"){const expected=process.env.CHAT_ACCESS_TOKEN;const supplied=request.headers.get("authorization")?.replace(/^Bearer\s+/i,"");if(!expected||!supplied||supplied!==expected)return Response.json({error:"Chat access is not configured or authorized."},{status:401});}
