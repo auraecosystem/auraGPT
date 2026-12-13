@@ -1,0 +1,1 @@
+export async function GET(){return Response.json({app:process.env.NEXT_PUBLIC_APP_NAME||"GPT-5 mini",provider:"openai",configured:Boolean(process.env.OPENAI_API_KEY),model:process.env.OPENAI_MODEL||"gpt-5-mini",authenticationRequired:process.env.NODE_ENV==="production"},{headers:{"Cache-Control":"no-store"}});}

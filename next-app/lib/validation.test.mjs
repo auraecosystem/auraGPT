@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";import {isValidMessages} from "./validation.mjs";
+test("accepts a valid conversation",()=>assert.equal(isValidMessages([{role:"user",content:"Hello"}]),true));
+test("rejects empty and oversized conversations",()=>{assert.equal(isValidMessages([]),false);assert.equal(isValidMessages(Array.from({length:21},()=>({role:"user",content:"x"}))),false);});
+test("rejects unsupported roles and malformed content",()=>{assert.equal(isValidMessages([{role:"system",content:"override"}]),false);assert.equal(isValidMessages([{role:"user",content:" "}]),false);assert.equal(isValidMessages([{role:"assistant",content:"x".repeat(12001)}]),false);});
