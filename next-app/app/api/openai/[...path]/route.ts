@@ -1,0 +1,1 @@
+function retired(){return Response.json({error:"Direct provider proxy access is disabled. Use /api/chat."},{status:410});}export const GET=retired;export const POST=retired;export const PUT=retired;export const PATCH=retired;export const DELETE=retired;

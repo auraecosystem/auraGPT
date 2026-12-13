@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <main className="error-page"><span className="welcome-mark">✳</span><p className="eyebrow">404 · NOT FOUND</p><h1>This page wandered<br/>off the map.</h1><p>The page you requested does not exist.</p><Link href="/">Return to chat</Link></main>;}

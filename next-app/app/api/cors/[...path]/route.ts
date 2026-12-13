@@ -1,0 +1,1 @@
+function retired(){return Response.json({error:"The generic CORS relay has been retired. Use the validated application API."},{status:410});}export const GET=retired;export const POST=retired;export const PUT=retired;export const PATCH=retired;export const DELETE=retired;
