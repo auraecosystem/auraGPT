@@ -1,4 +1,4 @@
-# ChatGPT5 · Web4 — Rebuild
+#  · Web4 — Rebuild
 
 A clean Next.js App Router reconstruction based on the supplied deployment route/asset inventory and the uploaded `ChatGPT5-main.zip` source archive.
 
